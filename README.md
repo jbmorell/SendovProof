@@ -56,4 +56,10 @@ the accompanying manuscript using Rubinstein's classical theorem.
 
 ## Paper
 
-ArXiv reference to be added before publication.
+## Paper
+
+Jorge A. Borrego-Morell,
+*An Elementary Proof of Sendov's Conjecture via the
+Polar–Origin Inequalities*, 2026.
+
+[arXiv:2611.37234 [math.CV]](https://arxiv.org/abs/2611.37234)
