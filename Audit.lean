@@ -1,0 +1,5 @@
+import SendovProof.Sendov
+
+#print axioms SendovProof.analytical_polar_origin_incompatibility
+#print axioms SendovProof.analytical_polar_origin_incompatibility_raw
+#print axioms SendovProof.strict_sendov_interior

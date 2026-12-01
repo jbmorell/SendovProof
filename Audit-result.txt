@@ -1,0 +1,3 @@
+'SendovProof.analytical_polar_origin_incompatibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SendovProof.analytical_polar_origin_incompatibility_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SendovProof.strict_sendov_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
